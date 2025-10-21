@@ -1,0 +1,113 @@
+# Gradle
+.gradle/
+build/
+**/build/
+local.properties
+
+# Gradle caches
+.gradle-cache/
+.gradle-test-kit/
+
+# IDE files
+.idea/
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/inspectionProfiles/
+.idea/shelf/
+
+# Android Studio captures
+captures/
+output.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keystore files (security-sensitive)
+*.jks
+*.keystore
+*.pem
+*.p12
+*.key
+*.crt
+
+# Application binaries
+*.apk
+*.ap_
+*.aab
+
+# NDK / CMake / Native
+.cxx/
+externalNativeBuild/
+
+# Generated files
+generated/
+**/generated/
+
+# Signing / credentials
+signing.properties
+secrets.properties
+.env
+*.keystore.properties
+
+# Crashlytics / Firebase
+crashlytics-build.properties
+fabric.properties
+google-services.json
+GoogleService-Info.plist
+
+# Compose compiler metrics (optional)
+compose-metrics/
+compose-reports/
+
+# Jetpack Compose preview cache
+*.preview-cache/
+
+# IntelliJ
+*.iml
+
+# Kotlin/JS or multiplatform build artifacts
+node_modules/
+dist/
+kotlin-js-store/
+
+# Temporary / misc
+.idea_modules/
+*.hprof
+*.lock
+*.bak
+*.orig
+*.tmp
+*.swp
+
+# Android Test outputs
+outputs/
+test-results/
+
+# Lint / reports
+lint-report.html
+lint-results.xml
+lint-results.html
+
+# KSP / KAPT generated sources
+ksp/
+build/generated/
+build/tmp/
+build/intermediates/
+
+# =========================================
+# Version Catalogs / Gradle Wrapper
+# =========================================
+# Keep these tracked:
+!gradle/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/libs.versions.toml
+!settings.gradle.kts
+!build.gradle.kts
