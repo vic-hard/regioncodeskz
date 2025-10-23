@@ -1,11 +1,27 @@
 package com.lime.region_codes_kz.di
 
+import android.content.Context
+import android.content.res.Resources
+import com.lime.region_codes_kz.di.qualifiers.ModernLicensePlatesResolverQualifier
+import com.lime.region_codes_kz.resolver.LicensePlatesResolver
+import com.lime.region_codes_kz.resolver.ModernLicensePlatesResolver
 import dagger.Module
+import dagger.Provides
 import dagger.hilt.InstallIn
+import dagger.hilt.android.qualifiers.ApplicationContext
 import dagger.hilt.components.SingletonComponent
 
 @Module
 @InstallIn(SingletonComponent::class)
 class AppModule {
+    @Provides
+    fun provideResources(@ApplicationContext context: Context): Resources {
+        return context.resources
+    }
 
+    @Provides
+    @ModernLicensePlatesResolverQualifier
+    fun provideModernLicensePlatesResolver(resources: Resources): LicensePlatesResolver {
+        return ModernLicensePlatesResolver(resources)
+    }
 }

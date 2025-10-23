@@ -4,7 +4,27 @@
 
     <!--  Modern License Plates region -->
     <string name="modern_numbers_title">Modern License Plate Codes (since 2012)</string>
+    <string name="astana">Astana</string>
     <string name="almaty">Almaty</string>
+    <string name="akmola_region">Akmola Region</string>
+    <string name="aktobe_region">Aktobe Region</string>
+    <string name="almaty_region">Almaty Region</string>
+    <string name="atyrau_region">Atyrau Region</string>
+    <string name="west_kazakhstan_region">West Kazakhstan Region</string>
+    <string name="zhambyl_region">Zhambyl Region</string>
+    <string name="karagandy_region">Karagandy Region</string>
+    <string name="kostanay_region">Kostanay Region</string>
+    <string name="kyzylorda_region">Kyzylorda Region</string>
+    <string name="mangystau_region">Mangystau Region</string>
+    <string name="turkestan_region">Turkestan Region</string>
+    <string name="pavlodar_region">Pavlodar Region</string>
+    <string name="north_kazakhstan_region">North Kazakhstan Region</string>
+    <string name="east_kazakhstan_region">East Kazakhstan Region</string>
+    <string name="shymkent">Shymkent</string>
+    <string name="abai_region">Abai Region</string>
+    <string name="jetisu_region">Jetisu Region</string>
+    <string name="ulytau_region">Ulytau Region</string>
+    <string name="region_not_defined">Region not defined</string>
     <!--  endregion -->
 
 </resources>
