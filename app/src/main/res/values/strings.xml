@@ -1,3 +1,10 @@
 <resources>
-    <string name="app_name">region-codes-kz</string>
+    <string name="app_name">Region codes of Kazakhstan</string>
+    <string name="kz">KZ</string>
+
+    <!--  Modern License Plates region -->
+    <string name="modern_numbers_title">Modern License Plate Codes (since 2012)</string>
+    <string name="almaty">Almaty</string>
+    <!--  endregion -->
+
 </resources>
