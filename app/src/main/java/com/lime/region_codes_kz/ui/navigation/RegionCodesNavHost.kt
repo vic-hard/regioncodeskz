@@ -9,9 +9,13 @@ import androidx.navigation.NavHostController
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import com.lime.region_codes_kz.ui.model.ModernLicensePlatesState
+import com.lime.region_codes_kz.ui.model.OldLicensePlatesState
 import com.lime.region_codes_kz.ui.navigation.destinations.ModernLicensePlates
+import com.lime.region_codes_kz.ui.navigation.destinations.OldLicensePlates
 import com.lime.region_codes_kz.ui.screens.ModernLicensePlatesScreen
+import com.lime.region_codes_kz.ui.screens.OldLicensePlatesScreen
 import com.lime.region_codes_kz.viewmodel.ModernLicensePlatesViewModel
+import com.lime.region_codes_kz.viewmodel.OldLicensePlatesViewModel
 
 @Composable
 internal fun RegionCodesNavHost(
@@ -27,6 +31,12 @@ internal fun RegionCodesNavHost(
             val viewModel: ModernLicensePlatesViewModel = hiltViewModel()
             val state: ModernLicensePlatesState by viewModel.state.collectAsState()
             ModernLicensePlatesScreen(state, viewModel::onKeyboardButtonClick)
+        }
+
+        composable<OldLicensePlates> {
+            val viewModel: OldLicensePlatesViewModel = hiltViewModel()
+            val state: OldLicensePlatesState by viewModel.state.collectAsState()
+            OldLicensePlatesScreen(state, viewModel::onKeyboardButtonClick)
         }
     }
 }

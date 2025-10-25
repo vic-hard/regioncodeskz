@@ -27,4 +27,9 @@
     <string name="region_not_defined">Region not defined</string>
     <!--  endregion -->
 
+    <!--  Old License Plates region -->
+    <string name="enter_first_letter">Enter the first letter of the plate</string>
+    <string name="old_license_plates_title">License plates 1993–2012</string>
+    <string name="old_karagandy_jezkazgan_region">Karagandy Region (until 1997 Jezkazgan region)</string>
+    <!--  endregion -->
 </resources>
