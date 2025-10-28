@@ -36,5 +36,13 @@
     <!--  Navigation Drawer region -->
     <string name="modern_plates_drawer_item_title">Modern region codes (since 2012)</string>
     <string name="old_plates_drawer_item_title">Old region codes</string>
+    <string name="diplomatic_plates_drawer_item_title">Codes on diplomatic plates</string>
+    <!--  endregion -->
+
+    <!--  Diplomatic License Plates -->
+    <string name="diplomatic_numbers_title">Codes on diplomatic plates</string>
+    <string name="diplomatic_numbers_hint">Enter first 3 digits of plate number\n(small numbers)</string>
+    <string name="diplomatic_not_defined">Diplomatic mission code\nnot defined</string>
+    <string name="united_states">United States &#127482;&#127480;</string>
     <!--  endregion -->
 </resources>

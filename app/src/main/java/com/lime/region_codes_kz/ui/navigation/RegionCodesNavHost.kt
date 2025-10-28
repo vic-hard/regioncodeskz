@@ -12,10 +12,13 @@ import androidx.navigation.compose.composable
 import com.lime.region_codes_kz.ui.model.ModernLicensePlatesState
 import com.lime.region_codes_kz.ui.model.OldLicensePlatesState
 import com.lime.region_codes_kz.ui.navigation.destinations.Destination
+import com.lime.region_codes_kz.ui.navigation.destinations.DiplomaticLicensePlates
 import com.lime.region_codes_kz.ui.navigation.destinations.ModernLicensePlates
 import com.lime.region_codes_kz.ui.navigation.destinations.OldLicensePlates
+import com.lime.region_codes_kz.ui.screens.DiplomaticLicensePlatesScreen
 import com.lime.region_codes_kz.ui.screens.ModernLicensePlatesScreen
 import com.lime.region_codes_kz.ui.screens.OldLicensePlatesScreen
+import com.lime.region_codes_kz.viewmodel.DiplomaticLicensePlatesViewModel
 import com.lime.region_codes_kz.viewmodel.ModernLicensePlatesViewModel
 import com.lime.region_codes_kz.viewmodel.OldLicensePlatesViewModel
 
@@ -39,6 +42,12 @@ internal fun RegionCodesNavHost(
             val viewModel: OldLicensePlatesViewModel = hiltViewModel()
             val state: OldLicensePlatesState by viewModel.state.collectAsState()
             OldLicensePlatesScreen(state, viewModel::onKeyboardButtonClick)
+        }
+
+        composable<DiplomaticLicensePlates> {
+            val viewModel: DiplomaticLicensePlatesViewModel = hiltViewModel()
+            val state: ModernLicensePlatesState by viewModel.state.collectAsState()
+            DiplomaticLicensePlatesScreen(state, viewModel::onKeyboardButtonClick)
         }
     }
 }

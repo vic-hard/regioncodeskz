@@ -38,7 +38,8 @@ fun MainNavigationDrawer(navController: NavHostController) {
     ) {
         val drawerItems = listOf(
             DrawerItem.NewNumbers,
-            DrawerItem.OldNumbers
+            DrawerItem.OldNumbers,
+            DrawerItem.DiplomaticNumbers
         )
 
         val drawerState = rememberDrawerState(DrawerValue.Closed)

@@ -2,8 +2,10 @@ package com.lime.region_codes_kz.di
 
 import android.content.Context
 import android.content.res.Resources
+import com.lime.region_codes_kz.di.qualifiers.DiplomaticLicensePlatesResolverQualifier
 import com.lime.region_codes_kz.di.qualifiers.ModernLicensePlatesResolverQualifier
 import com.lime.region_codes_kz.di.qualifiers.OldLicensePlatesResolverQualifier
+import com.lime.region_codes_kz.resolver.DiplomaticLicensePlatesResolver
 import com.lime.region_codes_kz.resolver.LicensePlatesResolver
 import com.lime.region_codes_kz.resolver.ModernLicensePlatesResolver
 import com.lime.region_codes_kz.resolver.OldLicensePlatesResolver
@@ -31,5 +33,11 @@ class AppModule {
     @OldLicensePlatesResolverQualifier
     fun provideOldLicensePlatesResolver(resources: Resources): LicensePlatesResolver {
         return OldLicensePlatesResolver(resources)
+    }
+
+    @Provides
+    @DiplomaticLicensePlatesResolverQualifier
+    fun provideDiplomaticLicensePlatesResolver(resources: Resources): LicensePlatesResolver {
+        return DiplomaticLicensePlatesResolver(resources)
     }
 }
