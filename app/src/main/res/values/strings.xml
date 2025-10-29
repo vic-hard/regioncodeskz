@@ -30,7 +30,6 @@
     <!--  Old License Plates region -->
     <string name="enter_first_letter">Enter the first letter of the plate</string>
     <string name="old_license_plates_title">License plates 1993–2012</string>
-    <string name="old_karagandy_jezkazgan_region">Karagandy Region (until 1997 Jezkazgan region)</string>
     <!--  endregion -->
 
     <!--  Navigation Drawer region -->
@@ -103,7 +102,7 @@
     <string name="latvia">Latvia &#127473;&#127483;</string>
     <string name="turkmenistan">Turkmenistan &#127481;&#127474;</string>
     <string name="spain">Spain &#127466;&#127480;</string>
-    <string name="unodc">United Nations Office on Drugs and Crime</string>
+    <string name="unodc">United Nations Office on Drugs and Crime (UNODC)</string>
     <string name="red_cross">Red Cross</string>
     <string name="united_nations">United Nations</string>
     <string name="sweden">Sweden &#127480;&#127466;</string>
@@ -129,7 +128,7 @@
     <string name="qatar">Qatar &#127478;&#127462;</string>
     <string name="iraq">Iraq &#x1F1EE;&#x1F1F6;</string>
     <string name="undp">United Nations Development Program</string>
-    <string name="mfa">Ministry of Foreign Affairs</string>
+    <string name="mfa">Ministry of Foreign Affairs (Kazakhstan &#x1F1F0;&#x1F1FF;)</string>
     <string name="diplomatic_not_defined">Diplomatic code not defined</string>
     <!--  endregion -->
 </resources>

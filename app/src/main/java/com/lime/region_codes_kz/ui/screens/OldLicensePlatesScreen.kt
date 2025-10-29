@@ -35,8 +35,8 @@ fun OldLicensePlatesScreenPreview() {
     ) {
         OldLicensePlatesScreen(
             state = OldLicensePlatesState(
-                "K",
-                stringResource(R.string.old_karagandy_jezkazgan_region)
+                "Z",
+                stringResource(R.string.astana)
             ),
             onKeyboardItemClick = { _, _ -> }
         )

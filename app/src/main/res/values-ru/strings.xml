@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Коды регионов Казахстана</string>
+    <string name="kz">KZ</string>
+
+    <!--  Modern License Plates region -->
+    <string name="modern_numbers_title">Новые номера (образца 2012 года)</string>
+    <string name="astana">Астана</string>
+    <string name="almaty">Алматы</string>
+    <string name="akmola_region">Акмолинская область</string>
+    <string name="aktobe_region">Актюбинская область</string>
+    <string name="almaty_region">Алматинская область</string>
+    <string name="atyrau_region">Атырауская область</string>
+    <string name="west_kazakhstan_region">Западно-Казахстанская область</string>
+    <string name="zhambyl_region">Жамбылская область</string>
+    <string name="karagandy_region">Карагандинская область</string>
+    <string name="kostanay_region">Костанайская область</string>
+    <string name="kyzylorda_region">Кызылординская область</string>
+    <string name="mangystau_region">Мангистауская область</string>
+    <string name="turkestan_region">Туркестанская область</string>
+    <string name="pavlodar_region">Павлодарская область</string>
+    <string name="north_kazakhstan_region">Северо-Казахстанская область</string>
+    <string name="east_kazakhstan_region">Восточно-Казахстанская область</string>
+    <string name="shymkent">Шымкент</string>
+    <string name="abai_region">Абайская область</string>
+    <string name="jetisu_region">Жетысуская область</string>
+    <string name="ulytau_region">Улытауская область</string>
+    <string name="region_not_defined">Код не существует</string>
+    <!--  endregion -->
+
+    <!--  Old License Plates region -->
+    <string name="enter_first_letter">Введите первую букву номера</string>
+    <string name="old_license_plates_title">Старые номера (1993–2012)</string>
+    <!--  endregion -->
+
+    <!--  Navigation Drawer region -->
+    <string name="modern_plates_drawer_item_title">Новые номера (с 2012)</string>
+    <string name="old_plates_drawer_item_title">Старые номера (1993–2012)</string>
+    <string name="diplomatic_plates_drawer_item_title">Дипломатические номера</string>
+    <!--  endregion -->
+
+    <!--  Diplomatic License Plates -->
+    <string name="diplomatic_numbers_title">Дипломатические номера</string>
+    <string name="diplomatic_numbers_hint">Введите первые 3 цифры номера\n(мелким шрифтом)</string>
+    <string name="united_states">Соединённые Штаты Америки &#127482;&#127480;</string>
+    <string name="iran">Иран &#127470;&#127475;</string>
+    <string name="china">Китайская Народная Республика &#127464;&#127475;</string>
+    <string name="turkey">Туреция &#127481;&#127479;</string>
+    <string name="germany">Федеративная Республика Германия &#127465;&#127466;</string>
+    <string name="pakistan">Пакистан &#127477;&#127472;</string>
+    <string name="israel">Израиль &#127470;&#127473;</string>
+    <string name="india">Индия &#127470;&#127475;</string>
+    <string name="canada">Канада &#127464;&#127462;</string>
+    <string name="north_korea">Корейская Народно-Демократическая Республика &#x1F1F0;&#x1F1F5;</string>
+    <string name="france">Франция &#127467;&#127479;</string>
+    <string name="mongolia">Монголия &#x1F1F2;&#x1F1F3;</string>
+    <string name="italy">Италия &#127470;&#127481;</string>
+    <string name="cuba">Куба &#127464;&#127482;</string>
+    <string name="hungary">Венгрия &#127469;&#127482;</string>
+    <string name="libya">Ливия &#x1F1F1;&#x1F1FE;</string>
+    <string name="romania">Румыния &#127479;&#127476;</string>
+    <string name="united_kingdom">Великобритания &#127468;&#127463;</string>
+    <string name="russia">Российская Федерация &#127479;&#127482;</string>
+    <string name="armenia">Армения &#127462;&#127474;</string>
+    <string name="japan">Япония &#127471;&#127477;</string>
+    <string name="switzerland">Швейцария &#127464;&#127469;</string>
+    <string name="uzbekistan">Республика Узбекистан &#x1F1FA;&#x1F1FF;</string>
+    <string name="palestine">Палестина &#x1F1F5;&#x1F1F8;</string>
+    <string name="south_korea">Республика Корея &#127472;&#127479;</string>
+    <string name="egypt">Египет &#127466;&#127468;</string>
+    <string name="czech_republic">Чешская Республика &#127464;&#127487;</string>
+    <string name="lithuania">Литва &#127473;&#127481;</string>
+    <string name="georgia">Грузия &#127468;&#127466;</string>
+    <string name="tajikistan">Республика Таджикистан &#x1F1F9;&#x1F1EF;</string>
+    <string name="poland">Польша &#127477;&#127473;</string>
+    <string name="bulgaria">Болария &#127463;&#127468;</string>
+    <string name="ukraine">Украина &#127482;&#127462;</string>
+    <string name="afghanistan">Афганистан &#x1F1E6;&#x1F1EB;</string>
+    <string name="central_asia_recep">Центральноазиатское региональное\nэкономическое сотрудничество</string>
+    <string name="unicef">UNICEF</string>
+    <string name="lebanon">Ливан &#x1F1F1;&#x1F1E7;</string>
+    <string name="kyrgyzstan">Кыргызская Республика &#x1F1F0;&#x1F1EC;</string>
+    <string name="european_union">Европейский Союз &#127466;&#127482;</string>
+    <string name="vatican_city">Ватикан &#x1F1FB;&#x1F1E6;</string>
+    <string name="netherlands">Нидерланды &#127475;&#127473;</string>
+    <string name="croatia">Хорватия &#127469;&#127479;</string>
+    <string name="australia">Австралия &#127462;&#127482;</string>
+    <string name="unhcr">Управление верховного комиссара ООН\nпо делам беженцев (UNHCR)</string>
+    <string name="unesco">UNESCO</string>
+    <string name="mir">Мир (телерадиокомпания)</string>
+    <string name="aral_fund">Международный Фонд спасения Арала</string>
+    <string name="malaysia">Малайзия &#127474;&#127486;</string>
+    <string name="greece">Греция &#127468;&#127479;</string>
+    <string name="belgium">Бельгия &#127463;&#127466;</string>
+    <string name="saudi_arabia">Саудовская Аравия &#127480;&#127462;</string>
+    <string name="islamic_dev_bank">Исламский банк развития</string>
+    <string name="belarus">Беларусь &#127463;&#127486;</string>
+    <string name="asian_dev_bank">Азиатский банк развития</string>
+    <string name="iom">Международная организация по миграции</string>
+    <string name="eurasian_econ_comm">Евразийское экономическое сообщество</string>
+    <string name="osce">Организация по безопасности и\nсотрудничеству в Европе (ОБСЕ)</string>
+    <string name="thailand">Таиланд &#127481;&#127469;</string>
+    <string name="latvia">Латвия &#127473;&#127483;</string>
+    <string name="turkmenistan">Туркменистан &#127481;&#127474;</string>
+    <string name="spain">Испания &#127466;&#127480;</string>
+    <string name="unodc">Управление ООН по наркотикам\nи преступности (UNODC)</string>
+    <string name="red_cross">Международное движение Красного Креста\nи Красного Полумесяца</string>
+    <string name="united_nations">Организация Объединённых Наций (ООН)</string>
+    <string name="sweden">Швеция &#127480;&#127466;</string>
+    <string name="austria">Австрия &#127462;&#127481;</string>
+    <string name="yemen">Йемен &#127486;&#127466;</string>
+    <string name="malta">Мальтийский орден</string>
+    <string name="south_africa">Южно-Африканская Республика &#127487;&#127462;</string>
+    <string name="norway">Норвегия &#127475;&#127476;</string>
+    <string name="azerbaijan">Азербайджан &#127462;&#127487;</string>
+    <string name="slovakia">Словакия &#127480;&#127472;</string>
+    <string name="denmark">Дания &#127465;&#127472;</string>
+    <string name="finland">Финляндия &#127467;&#127470;</string>
+    <string name="ifc">Международная финансовая корпорация</string>
+    <string name="uae">Объединённые Арабские Эмираты &#x1F1E6;&#x1F1EA;</string>
+    <string name="cica">Совещание по взаимодействию\nи мерам доверия в Азии</string>
+    <string name="eurasian_dev_bank">Евразийский банк развития</string>
+    <string name="brazil">Бразилия &#127463;&#127479;</string>
+    <string name="aids_project">Группа управления региональным проектом\nпо борьбе со СПИДом в Центральной Азии</string>
+    <string name="oman">Оман &#127476;&#127474;</string>
+    <string name="jordan">Иордания &#x1F1EF;&#x1F1F4;</string>
+    <string name="who">Всемирная организация здравоохранения (WHO)</string>
+    <string name="vietnam">Вьетнам &#127483;&#127475;</string>
+    <string name="qatar">Катар &#127478;&#127462;</string>
+    <string name="iraq">Ирак &#x1F1EE;&#x1F1F6;</string>
+    <string name="undp">Программа развития ООН</string>
+    <string name="mfa">Министерство иностранных дел Казахстана &#x1F1F0;&#x1F1FF;</string>
+    <string name="diplomatic_not_defined">Код не существует</string>
+    <!--  endregion -->
+</resources>
