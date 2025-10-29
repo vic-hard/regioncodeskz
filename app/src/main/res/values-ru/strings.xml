@@ -4,7 +4,7 @@
     <string name="kz">KZ</string>
 
     <!--  Modern License Plates region -->
-    <string name="modern_numbers_title">Новые номера (образца 2012 года)</string>
+    <string name="modern_numbers_title">Новые номера\n(образца 2012 года)</string>
     <string name="astana">Астана</string>
     <string name="almaty">Алматы</string>
     <string name="akmola_region">Акмолинская область</string>
@@ -42,7 +42,7 @@
     <!--  Diplomatic License Plates -->
     <string name="diplomatic_numbers_title">Дипломатические номера</string>
     <string name="diplomatic_numbers_hint">Введите первые 3 цифры номера\n(мелким шрифтом)</string>
-    <string name="united_states">Соединённые Штаты Америки &#127482;&#127480;</string>
+    <string name="united_states">Соединённые Штаты\nАмерики &#127482;&#127480;</string>
     <string name="iran">Иран &#127470;&#127475;</string>
     <string name="china">Китайская Народная Республика &#127464;&#127475;</string>
     <string name="turkey">Туреция &#127481;&#127479;</string>

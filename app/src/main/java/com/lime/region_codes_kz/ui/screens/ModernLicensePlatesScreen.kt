@@ -61,6 +61,7 @@ fun ModernLicensePlatesScreen(
                     .align(Alignment.CenterHorizontally)
                     .padding(top = 16.dp),
                 text = state.regionString,
+                textAlign = TextAlign.Center,
                 style = MaterialTheme.typography.titleLarge
             )
         }
