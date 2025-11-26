@@ -21,10 +21,10 @@ import androidx.compose.ui.graphics.RectangleShape
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.TextStyle
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.lime.region_codes_kz.R
+import com.lime.region_codes_kz.ui.AutoScaledText
 import com.lime.region_codes_kz.ui.dpToSp
 
 @Composable
@@ -68,13 +68,12 @@ fun ModernLicensePlatesLayout(
             )
         }
         VerticalDivider(thickness = 3.dp, color = Color.Black)
-        Text(
+        AutoScaledText(
             modifier = Modifier
                 .wrapContentSize()
                 .padding(start = 8.dp, end = 15.dp),
             text = text,
-            textAlign = TextAlign.Center,
-            style = TextStyle(color = Color.Black, fontSize = dpToSp(dp = 120.dp))
+            maxFontSize = dpToSp(dp = 120.dp)
         )
     }
 }
