@@ -1,6 +1,6 @@
 package com.lime.region_codes_kz.viewmodel
 
-import androidx.lifecycle.ViewModel
+import com.lime.region_codes_kz.data.repository.InAppReviewCountRepository
 import com.lime.region_codes_kz.di.qualifiers.OldLicensePlatesResolverQualifier
 import com.lime.region_codes_kz.resolver.LicensePlatesResolver
 import com.lime.region_codes_kz.ui.model.KeyType
@@ -13,8 +13,9 @@ import javax.inject.Inject
 
 @HiltViewModel
 class OldLicensePlatesViewModel @Inject constructor(
-    @OldLicensePlatesResolverQualifier private val licensePlatesResolver: LicensePlatesResolver
-) : ViewModel() {
+    @OldLicensePlatesResolverQualifier private val licensePlatesResolver: LicensePlatesResolver,
+    inAppReviewCountRepository: InAppReviewCountRepository
+) : BaseLicensePlatesViewModel(inAppReviewCountRepository) {
    private val _state = MutableStateFlow(OldLicensePlatesState())
    val state = _state.asStateFlow()
 
@@ -25,6 +26,7 @@ class OldLicensePlatesViewModel @Inject constructor(
            }
            else -> {
                processUserInput(text)
+               validateAndIncreaseInAppUpdateCount()
            }
        }
    }
@@ -44,6 +46,13 @@ class OldLicensePlatesViewModel @Inject constructor(
         )
         _state.update {
             it.copy(regionString = regionString)
+        }
+    }
+
+    private fun validateAndIncreaseInAppUpdateCount() {
+        val number = listOf(state.value.selectedSymbol)
+        if (licensePlatesResolver.isValidNumber(number)) {
+            increaseInAppReviewCount()
         }
     }
 }

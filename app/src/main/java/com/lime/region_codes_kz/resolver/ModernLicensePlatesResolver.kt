@@ -35,4 +35,36 @@ class ModernLicensePlatesResolver(private val resources: Resources) : LicensePla
             else -> resources.getString(R.string.region_not_defined)
         }
     }
+
+    override fun isValidNumber(numericInput: List<String>): Boolean {
+        if (numericInput.size != 2)
+            return false
+
+        return validNumbers.contains(
+            numericInput.joinToString(separator = "")
+        )
+    }
+
+    private val validNumbers = setOf(
+        "01", // Astana
+        "02", // Almaty
+        "03", // Akmola Region
+        "04", // Aktobe Region
+        "05", // Almaty Region
+        "06", // Atyrau Region
+        "07", // West Kazakhstan Region
+        "08", // Zhambyl Region
+        "09", // Karagandy Region
+        "10", // Kostanay Region
+        "11", // Kyzylorda Region
+        "12", // Mangystau Region
+        "13", // Turkestan Region
+        "14", // Pavlodar Region
+        "15", // North Kazakhstan Region
+        "16", // East Kazakhstan Region
+        "17", // Shymkent
+        "18", // Abai Region
+        "19", // Jetisu Region
+        "20"  // Ulytau Region
+    )
 }

@@ -105,4 +105,104 @@ class DiplomaticLicensePlatesResolver(
             else -> resources.getString(R.string.diplomatic_not_defined)
         }
     }
+
+    override fun isValidNumber(numericInput: List<String>): Boolean {
+        if (numericInput.size != 3)
+            return false
+
+        return validNumbers.contains(
+            numericInput.joinToString(separator = "")
+        )
+    }
+
+    private val validNumbers = setOf(
+        "001", // United States
+        "002", // Iran
+        "003", // China
+        "004", // Turkey
+        "005", // Germany
+        "006", // Pakistan
+        "007", // Israel
+        "008", // India
+        "009", // Canada
+        "010", // North Korea
+        "011", // France
+        "012", // Mongolia
+        "013", // Italy
+        "014", // Cuba
+        "015", // Hungary
+        "016", // Libya
+        "017", // Romania
+        "018", // United Kingdom
+        "019", // Russia
+        "020", // Armenia
+        "021", // Japan
+        "022", // Switzerland
+        "023", // Uzbekistan
+        "024", // Palestine
+        "025", // South Korea
+        "026", // Egypt
+        "027", // Czech Republic
+        "028", // Lithuania
+        "029", // Georgia
+        "031", // Tajikistan
+        "032", // Poland
+        "033", // Bulgaria
+        "034", // Ukraine
+        "035", // Afghanistan
+        "036", // Central Asia Recep
+        "037", // UNICEF
+        "038", // Lebanon
+        "039", // Kyrgyzstan
+        "040", // European Union
+        "041", // Vatican City
+        "042", // Netherlands
+        "043", // Croatia
+        "044", // Australia
+        "045", // UNHCR
+        "046", // UNESCO
+        "047", // MIR
+        "048", // Aral Fund
+        "049", // Malaysia
+        "050", // Greece
+        "051", // Belgium
+        "052", // Saudi Arabia
+        "053", // Islamic Development Bank
+        "054", // Belarus
+        "055", // Asian Development Bank
+        "056", // IOM
+        "057", // Eurasian Economic Commission
+        "058", // OSCE
+        "059", // Thailand
+        "060", // Latvia
+        "061", // Turkmenistan
+        "062", // Spain
+        "063", // UNODC
+        "064", // Red Cross
+        "065", // United Nations
+        "067", // Sweden
+        "068", // Austria
+        "069", // Yemen
+        "070", // Malta
+        "071", // South Africa
+        "072", // Norway
+        "073", // Azerbaijan
+        "074", // Slovakia
+        "075", // Denmark
+        "076", // Finland
+        "078", // IFC
+        "079", // UAE
+        "080", // CICA
+        "081", // Eurasian Development Bank
+        "082", // Brazil
+        "083", // AIDS Project
+        "084", // Oman
+        "085", // Jordan
+        "086", // WHO
+        "087", // Vietnam
+        "088", // Qatar
+        "089", // Iraq
+        "097", // UNDP
+        "100"  // Ministry of Foreign Affairs (MFA)
+    )
 }

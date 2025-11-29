@@ -14,6 +14,8 @@ navigation = "2.8.7"
 hilt-navigation-compose = "1.3.0"
 serialization = "1.9.0"
 timber = '5.0.1'
+datastore = '1.2.0'
+in-app-review = '2.0.2'
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -35,7 +37,10 @@ hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref
 hilt-android-compiler = { group = "com.google.dagger", name = "hilt-android-compiler", version.ref = "hilt" }
 hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "hilt-navigation-compose" }
 kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "serialization" }
-timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "timber"}
+timber = { group = "com.jakewharton.timber", name = "timber", version.ref = "timber" }
+datastore = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastore" }
+app-review = { group = "com.google.android.play", name = "review", version.ref = "in-app-review" }
+app-review-ktx = { group = "com.google.android.play", name = "review-ktx", version.ref = "in-app-review" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }

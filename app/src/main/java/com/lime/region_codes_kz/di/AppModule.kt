@@ -2,6 +2,8 @@ package com.lime.region_codes_kz.di
 
 import android.content.Context
 import android.content.res.Resources
+import com.google.android.play.core.review.ReviewManager
+import com.google.android.play.core.review.ReviewManagerFactory
 import com.lime.region_codes_kz.di.qualifiers.DiplomaticLicensePlatesResolverQualifier
 import com.lime.region_codes_kz.di.qualifiers.ModernLicensePlatesResolverQualifier
 import com.lime.region_codes_kz.di.qualifiers.OldLicensePlatesResolverQualifier
@@ -39,5 +41,10 @@ class AppModule {
     @DiplomaticLicensePlatesResolverQualifier
     fun provideDiplomaticLicensePlatesResolver(resources: Resources): LicensePlatesResolver {
         return DiplomaticLicensePlatesResolver(resources)
+    }
+
+    @Provides
+    fun provideInAppReviewManager(@ApplicationContext context: Context): ReviewManager {
+        return ReviewManagerFactory.create(context)
     }
 }

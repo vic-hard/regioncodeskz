@@ -1,6 +1,6 @@
 package com.lime.region_codes_kz.viewmodel
 
-import androidx.lifecycle.ViewModel
+import com.lime.region_codes_kz.data.repository.InAppReviewCountRepository
 import com.lime.region_codes_kz.di.qualifiers.DiplomaticLicensePlatesResolverQualifier
 import com.lime.region_codes_kz.resolver.LicensePlatesResolver
 import com.lime.region_codes_kz.ui.model.KeyType
@@ -14,16 +14,19 @@ import javax.inject.Inject
 private const val MODERN_LICENSE_PlATES_LENGTH = 3
 @HiltViewModel
 class DiplomaticLicensePlatesViewModel @Inject constructor(
-    @DiplomaticLicensePlatesResolverQualifier private val licensePlatesResolver: LicensePlatesResolver
-) : ViewModel() {
+    @DiplomaticLicensePlatesResolverQualifier private val licensePlatesResolver: LicensePlatesResolver,
+    inAppReviewCountRepository: InAppReviewCountRepository
+) : BaseLicensePlatesViewModel(inAppReviewCountRepository) {
     private val _state = MutableStateFlow(ModernLicensePlatesState())
     val state = _state.asStateFlow()
 
     fun onKeyboardButtonClick(text: String, keyType: KeyType) {
-        if (keyType == KeyType.Delete)
+        if (keyType == KeyType.Delete) {
             onDeleteClick()
-        else
+        } else {
             processUserInput(text)
+            validateAndIncreaseInAppUpdateCount()
+        }
     }
 
     private fun onDeleteClick() {
@@ -40,6 +43,13 @@ class DiplomaticLicensePlatesViewModel @Inject constructor(
             it.copy(selectedSymbols = updatedSymbols)
         }
         updateRegionString()
+    }
+
+    private fun validateAndIncreaseInAppUpdateCount() {
+        val number = state.value.selectedSymbols
+        if (licensePlatesResolver.isValidNumber(number)) {
+            increaseInAppReviewCount()
+        }
     }
 
     private fun isInputAllowed(): Boolean =
